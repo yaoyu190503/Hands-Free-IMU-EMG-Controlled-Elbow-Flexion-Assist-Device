@@ -9,3 +9,5 @@ build/
 dist/
 *.egg-info/
 runs/
+.pio/
+/firmware/imu_servo_bench/lib/SCServo/
